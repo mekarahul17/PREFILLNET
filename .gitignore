@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 __pycache__/
 *.py[cod]
@@ -34,3 +35,4 @@ datasets/**/*
 # Results (keep folder, ignore contents by default)
 results/**/*
 !results/.gitkeep
+=======

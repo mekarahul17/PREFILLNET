@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrefillNet-Image-Inpainting
 
 Minimal scaffold for a PrefillNet-style image inpainting project.
@@ -59,3 +60,4 @@ python code/human_inpaint.py --help
 
 - Image/PDF assets in `assets/`, `docs/`, and `results/` are placeholders in this scaffold. Add your real files there.
 - Put datasets under `datasets/` (see `datasets/README.md`).
+=======
