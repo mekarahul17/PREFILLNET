@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ML artifacts / logs
+checkpoints/
+logs/
+runs/
+wandb/
+
+# Data (keep folder, ignore contents by default)
+datasets/**/*
+!datasets/README.md
+
+# Results (keep folder, ignore contents by default)
+results/**/*
+!results/.gitkeep
